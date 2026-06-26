@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国税务发票"
+  short_description: "中国增值税发票与数电票流程建模"
+  default_prompt: "Use $china-tax-invoice to design a China VAT invoice workflow for my order finance system."
